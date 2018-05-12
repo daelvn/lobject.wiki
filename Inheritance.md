@@ -8,7 +8,7 @@ end)
 ```
 We start by thinking that all living beings have an age, which if it is not provided, it must be 0.
 Now we will create a `Human` class that will inherit from `Being`, we will do it like this:
-```
+```lua
 local Human = Class ("Human", Being) (function (argl)
   -- I haven't been able to implement multiple inheritance in the arguments
   -- Help is appreciated!
